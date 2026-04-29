@@ -1,0 +1,1320 @@
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target _nubot_common_generate_messages_check_deps_InterfaceInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_BallHandle
+[  0%] Built target _nubot_common_generate_messages_check_deps_BallInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_BCIInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_PPoint
+[  0%] Built target _nubot_common_generate_messages_check_deps_TargetInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_ResetInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_AllocationInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_VelCmd
+[  0%] Built target _nubot_common_generate_messages_check_deps_OpponentInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_StrategyInfo
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target _nubot_common_generate_messages_check_deps_Angle
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target _nubot_common_generate_messages_check_deps_Point2d
+[  0%] Built target _nubot_common_generate_messages_check_deps_Point3d
+[  0%] Built target _nubot_common_generate_messages_check_deps_Shoot
+[  0%] Built target _nubot_common_generate_messages_check_deps_RobotInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_GazeboInfo
+[  0%] Built target _nubot_common_generate_messages_check_deps_Dribble
+[  0%] Built target bci_background_generate_messages_lisp
+[  0%] Built target bci_background_generate_messages_py
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target _nubot_control_generate_messages_check_deps_DebugInfo
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target gazebo_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target dynamic_reconfigure_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_generate_messages_lisp
+[  0%] Built target dynamic_reconfigure_gencfg
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Building CXX object nubot_control/CMakeFiles/nubot_control_node.dir/src/behaviour.cpp.o
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target trajectory_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  1%] Built target tf2_msgs_generate_messages_lisp
+[  1%] Built target tf_generate_messages_lisp
+[  1%] Building CXX object nubot_control/CMakeFiles/nubot_control_node.dir/src/subtargets.cpp.o
+[  1%] Built target gazebo_msgs_generate_messages_lisp
+[  1%] Built target actionlib_msgs_generate_messages_cpp
+[  1%] Built target tf_generate_messages_py
+[  1%] Built target actionlib_generate_messages_eus
+[  1%] Built target actionlib_generate_messages_lisp
+[  1%] Built target tf_generate_messages_cpp
+[  1%] Built target tf2_msgs_generate_messages_eus
+[  1%] Built target gazebo_ros_gencfg
+[  1%] Built target actionlib_msgs_generate_messages_lisp
+[  1%] Built target trajectory_msgs_generate_messages_lisp
+[  2%] Building CXX object nubot_control/CMakeFiles/nubot_control_node.dir/src/main.cpp.o
+[  2%] Built target actionlib_generate_messages_cpp
+[  2%] Built target actionlib_msgs_generate_messages_py
+[  2%] Built target tf2_msgs_generate_messages_nodejs
+[  2%] Built target tf2_msgs_generate_messages_py
+[  2%] Built target tf_generate_messages_nodejs
+[  2%] Built target gazebo_msgs_generate_messages_cpp
+[  2%] Built target gazebo_msgs_generate_messages_eus
+[  2%] Built target trajectory_msgs_generate_messages_nodejs
+[  2%] Building CXX object bci_control/CMakeFiles/bci_control_node.dir/src/BCI_Mainwindow.cpp.o
+[  2%] Built target actionlib_generate_messages_nodejs
+[  2%] Built target trajectory_msgs_generate_messages_eus
+[  3%] Built target gazebo_msgs_generate_messages_nodejs
+[  4%] Built target actionlib_msgs_generate_messages_nodejs
+[  4%] Building CXX object nubot_control/CMakeFiles/nubot_control_node.dir/src/robot_control.cpp.o
+[  4%] Built target actionlib_generate_messages_py
+[  4%] Building CXX object bci_control/CMakeFiles/bci_control_node.dir/src/robot2BCI.cpp.o
+[  4%] Built target trajectory_msgs_generate_messages_cpp
+[  4%] Built target tf_generate_messages_eus
+[  4%] Building CXX object nubot_control/CMakeFiles/nubot_control_node.dir/src/role_assignment.cpp.o
+[  4%] Built target tf2_msgs_generate_messages_cpp
+[ 41%] Built target nubot_common_generate_messages_cpp
+[ 58%] Built target nubot_common_generate_messages_lisp
+[ 65%] Built target nubot_common_generate_messages_eus
+[ 74%] Built target nubot_common_generate_messages_py
+[ 77%] Built target nubot_common_generate_messages_nodejs
+[ 79%] Built target nubot_control_generate_messages_eus
+[ 82%] Built target nubot_control_generate_messages_py
+[ 82%] Built target nubot_control_generate_messages_nodejs
+[ 82%] Built target nubot_control_generate_messages_lisp
+[ 84%] Built target nubot_control_generate_messages_cpp
+[ 84%] Built target bci_background_generate_messages_cpp
+[ 84%] Built target bci_background_generate_messages_nodejs
+[ 85%] Built target bci_background_generate_messages_eus
+[ 86%] Built target nubot_teleop_keyboard
+[ 86%] Built target nubot_common_generate_messages
+[ 86%] Building CXX object nubot_gazebo/CMakeFiles/ball_gazebo.dir/src/ball_gazebo.cpp.o
+[ 87%] Building CXX object nubot_gazebo/CMakeFiles/rival_gazebo.dir/src/rival_gazebo.cpp.o
+[ 87%] Built target nubot_control_generate_messages
+[ 87%] Built target bci_background_generate_messages
+[ 88%] Building CXX object nubot_gazebo/CMakeFiles/nubot_gazebo.dir/src/nubot_gazebo.cpp.o
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp: In constructor ‘nubot::Line_::Line_(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:41:12: warning: ‘nubot::Line_::b_’ will be initialized after [-Wreorder]
+   41 |  double k_,b_;     //< slope and intercept form:Ax+By+C=0
+      |            ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:40:9: warning:   ‘double nubot::Line_::A_’ [-Wreorder]
+   40 |  double A_,B_,C_;  //< general form: Ax+By+C=0;
+      |         ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:66:8: warning:   when initialized here [-Wreorder]
+   66 | inline Line_::Line_(double k,double b) : k_(k),b_(b),A_(k),B_(-1),C_(b),isSlope_(true),isLine_(true) {}
+      |        ^~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp: In member function ‘void nubot::Subtargets::subtarget(nubot::DPoint, nubot::DPoint, bool)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:82:16: warning: variable ‘right’ set but not used [-Wunused-but-set-variable]
+   82 |     int left=0,right=0,sign_side=0,bp_num=0,bn_num=0;
+      |                ^~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:89:10: warning: variable ‘canpass’ set but not used [-Wunused-but-set-variable]
+   89 |     bool canpass=0;
+      |          ^~~~~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp: In constructor ‘nubot::Line_::Line_(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:41:12: warning: ‘nubot::Line_::b_’ will be initialized after [-Wreorder]
+   41 |  double k_,b_;     //< slope and intercept form:Ax+By+C=0
+      |            ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:40:9: warning:   ‘double nubot::Line_::A_’ [-Wreorder]
+   40 |  double A_,B_,C_;  //< general form: Ax+By+C=0;
+      |         ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:66:8: warning:   when initialized here [-Wreorder]
+   66 | inline Line_::Line_(double k,double b) : k_(k),b_(b),A_(k),B_(-1),C_(b),isSlope_(true),isLine_(true) {}
+      |        ^~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp: In member function ‘void nubot::Behaviour::move2Positionwithobs(float, float, nubot::DPoint, float, const DPoint&, const nubot::Angle&, bool)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:114:12: warning: variable ‘theta’ set but not used [-Wunused-but-set-variable]
+  114 |     double theta;
+      |            ^~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/subtargets.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/behaviour.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/role_assignment.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp: In constructor ‘nubot::Line_::Line_(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:41:12: warning: ‘nubot::Line_::b_’ will be initialized after [-Wreorder]
+   41 |  double k_,b_;     //< slope and intercept form:Ax+By+C=0
+      |            ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:40:9: warning:   ‘double nubot::Line_::A_’ [-Wreorder]
+   40 |  double A_,B_,C_;  //< general form: Ax+By+C=0;
+      |         ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:66:8: warning:   when initialized here [-Wreorder]
+   66 | inline Line_::Line_(double k,double b) : k_(k),b_(b),A_(k),B_(-1),C_(b),isSlope_(true),isLine_(true) {}
+      |        ^~~~~
+make[2]: *** [nubot_control/CMakeFiles/nubot_control_node.dir/build.make:76: nubot_control/CMakeFiles/nubot_control_node.dir/src/subtargets.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [nubot_control/CMakeFiles/nubot_control_node.dir/build.make:63: nubot_control/CMakeFiles/nubot_control_node.dir/src/behaviour.cpp.o] Error 1
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/role_assignment.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/role_assignment.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/role_assignment.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/role_assignment.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+make[2]: *** [nubot_control/CMakeFiles/nubot_control_node.dir/build.make:115: nubot_control/CMakeFiles/nubot_control_node.dir/src/role_assignment.cpp.o] Error 1
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/main.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp: In constructor ‘nubot::Line_::Line_(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:41:12: warning: ‘nubot::Line_::b_’ will be initialized after [-Wreorder]
+   41 |  double k_,b_;     //< slope and intercept form:Ax+By+C=0
+      |            ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:40:9: warning:   ‘double nubot::Line_::A_’ [-Wreorder]
+   40 |  double A_,B_,C_;  //< general form: Ax+By+C=0;
+      |         ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:66:8: warning:   when initialized here [-Wreorder]
+   66 | inline Line_::Line_(double k,double b) : k_(k),b_(b),A_(k),B_(-1),C_(b),isSlope_(true),isLine_(true) {}
+      |        ^~~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp: In constructor ‘nubot::Line_::Line_(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:41:12: warning: ‘nubot::Line_::b_’ will be initialized after [-Wreorder]
+   41 |  double k_,b_;     //< slope and intercept form:Ax+By+C=0
+      |            ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:40:9: warning:   ‘double nubot::Line_::A_’ [-Wreorder]
+   40 |  double A_,B_,C_;  //< general form: Ax+By+C=0;
+      |         ^~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:66:8: warning:   when initialized here [-Wreorder]
+   66 | inline Line_::Line_(double k,double b) : k_(k),b_(b),A_(k),B_(-1),C_(b),isSlope_(true),isLine_(true) {}
+      |        ^~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /opt/ros/noetic/include/message_filters/subscriber.h:38,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:12,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/main.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/main.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /opt/ros/noetic/include/message_filters/subscriber.h:38,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:12,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/main.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/main.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp: In member function ‘float Robot_Control::calculateDBI_(char, int)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:483:16: warning: variable ‘_dribble_id’ set but not used [-Wunused-but-set-variable]
+  483 |         char   _dribble_id=0;
+      |                ^~~~~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /opt/ros/noetic/include/message_filters/subscriber.h:38,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:12,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /opt/ros/noetic/include/message_filters/subscriber.h:38,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:12,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/subtargets.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/behaviour.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/role_assignment.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/include/robot_control.hpp:20,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_control/src/robot_control.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+make[2]: *** [nubot_control/CMakeFiles/nubot_control_node.dir/build.make:89: nubot_control/CMakeFiles/nubot_control_node.dir/src/main.cpp.o] Error 1
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/common.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/robot.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/ball.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/define.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static date_int_type_ boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_number(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:72:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::date(boost::date_time::date<T, calendar, duration_type_>::year_type, boost::date_time::date<T, calendar, duration_type_>::month_type, boost::date_time::date<T, calendar, duration_type_>::day_type) [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::year_type = boost::gregorian::greg_year; boost::date_time::date<T, calendar, duration_type_>::month_type = boost::gregorian::greg_month; boost::date_time::date<T, calendar, duration_type_>::day_type = boost::gregorian::greg_day]’
+/usr/include/boost/date_time/gregorian/greg_date.hpp:57:73:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   78 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:78:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcborstream.h:45,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/QtCore:40,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:11,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:196:1: note: candidate: ‘long double operator-(qfloat16, long double)’
+  196 | QF16_MAKE_ARITH_OP(long double)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:197:1: note: candidate: ‘double operator-(qfloat16, double)’
+  197 | QF16_MAKE_ARITH_OP(double)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:198:1: note: candidate: ‘float operator-(qfloat16, float)’
+  198 | QF16_MAKE_ARITH_OP(float)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:206:1: note: candidate: ‘double operator-(qfloat16, int)’
+  206 | QF16_MAKE_ARITH_OP_INT(-)
+      | ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/common.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/robot.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/ball.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/define.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+In file included from /usr/include/boost/date_time/gregorian_calendar.hpp:64,
+                 from /usr/include/boost/date_time/gregorian/greg_calendar.hpp:16,
+                 from /usr/include/boost/date_time/gregorian/gregorian_types.hpp:19,
+                 from /usr/include/boost/date_time/posix_time/posix_time_config.hpp:18,
+                 from /usr/include/boost/date_time/posix_time/posix_time_system.hpp:13,
+                 from /usr/include/boost/date_time/posix_time/ptime.hpp:12,
+                 from /usr/include/boost/date_time/posix_time/posix_time_types.hpp:12,
+                 from /usr/include/boost/thread/thread_time.hpp:11,
+                 from /usr/include/boost/thread/lock_types.hpp:18,
+                 from /usr/include/boost/thread/pthread/mutex.hpp:16,
+                 from /usr/include/boost/thread/mutex.hpp:16,
+                 from /opt/ros/noetic/include/ros/publisher.h:36,
+                 from /opt/ros/noetic/include/ros/node_handle.h:32,
+                 from /opt/ros/noetic/include/ros/ros.h:45,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:17,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/common.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/robot.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/ball.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/define.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/usr/include/boost/date_time/gregorian_calendar.ipp: In instantiation of ‘static short unsigned int boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::day_of_week(const ymd_type&) [with ymd_type_ = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>; date_int_type_ = unsigned int; boost::date_time::gregorian_calendar_base<ymd_type_, date_int_type_>::ymd_type = boost::date_time::year_month_day_base<boost::gregorian::greg_year, boost::gregorian::greg_month, boost::gregorian::greg_day>]’:
+/usr/include/boost/date_time/date.hpp:96:35:   required from ‘boost::date_time::date<T, calendar, duration_type_>::day_of_week_type boost::date_time::date<T, calendar, duration_type_>::day_of_week() const [with T = boost::gregorian::date; calendar = boost::gregorian::gregorian_calendar; duration_type_ = boost::gregorian::date_duration; boost::date_time::date<T, calendar, duration_type_>::day_of_week_type = boost::gregorian::greg_weekday]’
+/usr/include/boost/date_time/gregorian/conversion.hpp:51:36:   required from here
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: error: ambiguous overload for ‘operator-’ (operand types are ‘int’ and ‘const boost::gregorian::greg_month’)
+   23 |     unsigned short a = static_cast<unsigned short>((14-ymd.month)/12);
+      |                                                    ~~~^~~~~~~~~~~
+/usr/include/boost/date_time/gregorian_calendar.ipp:23:55: note: candidate: ‘operator-(int, int)’ <built-in>
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcborstream.h:45,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/QtCore:40,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:11,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:196:1: note: candidate: ‘long double operator-(qfloat16, long double)’
+  196 | QF16_MAKE_ARITH_OP(long double)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:197:1: note: candidate: ‘double operator-(qfloat16, double)’
+  197 | QF16_MAKE_ARITH_OP(double)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:198:1: note: candidate: ‘float operator-(qfloat16, float)’
+  198 | QF16_MAKE_ARITH_OP(float)
+      | ^~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qfloat16.h:206:1: note: candidate: ‘double operator-(qfloat16, int)’
+  206 | QF16_MAKE_ARITH_OP_INT(-)
+      | ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/DPoint.hpp:5,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/PPoint.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Line.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Circle.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/core.hpp:18,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/common.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/robot.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/ball.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/define.hpp:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/include/robot2BCI.h:4,
+                 from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/robot2BCI.cpp:1:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_common/core/Angle.hpp:132:44: note: candidate: ‘nubot::Angle nubot::operator-(const nubot::Angle&, const _Tp&) [with _Tp = boost::gregorian::greg_month]’
+  132 | template<typename _Tp> static inline Angle operator - (const Angle & a , const _Tp & b){
+      |                                            ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/BCI_Mainwindow.cpp: In constructor ‘MainWindow::MainWindow(nubot::interface_Info&, nubot::BCIcontrol_Info&, nubot::BCI_signal&, QWidget*)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/BCI_Mainwindow.cpp:34:5: error: ‘QRegExpValidator’ was not declared in this scope; did you mean ‘QValidator’?
+   34 |     QRegExpValidator v(rx, nullptr);
+      |     ^~~~~~~~~~~~~~~~
+      |     QValidator
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/bci_control/src/BCI_Mainwindow.cpp:36:30: error: ‘v’ was not declared in this scope
+   36 |     ui->IP_in->setValidator(&v);
+      |                              ^
+make[2]: *** [nubot_control/CMakeFiles/nubot_control_node.dir/build.make:102: nubot_control/CMakeFiles/nubot_control_node.dir/src/robot_control.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2049: nubot_control/CMakeFiles/nubot_control_node.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+make[2]: *** [bci_control/CMakeFiles/bci_control_node.dir/build.make:146: bci_control/CMakeFiles/bci_control_node.dir/src/robot2BCI.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [bci_control/CMakeFiles/bci_control_node.dir/build.make:120: bci_control/CMakeFiles/bci_control_node.dir/src/BCI_Mainwindow.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:3169: bci_control/CMakeFiles/bci_control_node.dir/all] Error 2
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp: In member function ‘void gazebo::RivalGazebo::set_robot_pos(const ResetInfo&)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp:31:5: error: ‘math’ has not been declared
+   31 |     math::Pose _rival_pos=math::Pose::Zero;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp:38:9: error: ‘_rival_pos’ was not declared in this scope
+   38 |         _rival_pos.Set(math::Vector3(_msg.opp_x[AgentID_-1]*CM2M_CONVERSION,_msg.opp_y[AgentID_-1]*CM2M_CONVERSION,0),math::Vector3(0,0,_msg.opp_theta[AgentID_-1]));
+      |         ^~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp:38:24: error: ‘math’ has not been declared
+   38 |         _rival_pos.Set(math::Vector3(_msg.opp_x[AgentID_-1]*CM2M_CONVERSION,_msg.opp_y[AgentID_-1]*CM2M_CONVERSION,0),math::Vector3(0,0,_msg.opp_theta[AgentID_-1]));
+      |                        ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp:38:119: error: ‘math’ has not been declared
+   38 |         _rival_pos.Set(math::Vector3(_msg.opp_x[AgentID_-1]*CM2M_CONVERSION,_msg.opp_y[AgentID_-1]*CM2M_CONVERSION,0),math::Vector3(0,0,_msg.opp_theta[AgentID_-1]));
+      |                                                                                                                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp: In member function ‘virtual void gazebo::BallGazebo::UpdateChild()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:57:12: error: ‘math’ does not name a type
+   57 |     static math::Vector3 ball_vel(0, 0, 0);
+      |            ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/rival_gazebo.cpp:39:32: error: ‘_rival_pos’ was not declared in this scope
+   39 |     rival_model_->SetWorldPose(_rival_pos);
+      |                                ^~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:62:7: error: ‘ball_vel’ was not declared in this scope
+   62 |       ball_vel.Set(vel_x_, vel_y_, 0);
+      |       ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp: In member function ‘void gazebo::BallGazebo::ball_vel_decay(double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:71:5: error: ‘math’ has not been declared
+   71 |     math::Vector3   vel = football_model_->GetWorldLinearVel();
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:72:36: error: ‘vel’ was not declared in this scope
+   72 |     static double   last_vel_len = vel.GetLength();
+      |                                    ^~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:77:29: error: ‘class gazebo::physics::Model’ has no member named ‘GetWorldPose’; did you mean ‘SetWorldPose’?
+   77 |         if(football_model_->GetWorldPose().pos.z <= 0.12 &&
+      |                             ^~~~~~~~~~~~
+      |                             SetWorldPose
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:88:39: error: ‘math’ has not been declared
+   88 |         football_model_->SetLinearVel(math::Vector3::Zero);
+      |                                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp: In member function ‘void gazebo::BallGazebo::detect_ball_out()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:96:37: error: ‘class gazebo::physics::Model’ has no member named ‘GetWorldPose’; did you mean ‘SetWorldPose’?
+   96 |     double pos_x = football_model_->GetWorldPose().pos.x;
+      |                                     ^~~~~~~~~~~~
+      |                                     SetWorldPose
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:97:37: error: ‘class gazebo::physics::Model’ has no member named ‘GetWorldPose’; did you mean ‘SetWorldPose’?
+   97 |     double pos_y = football_model_->GetWorldPose().pos.y;
+      |                                     ^~~~~~~~~~~~
+      |                                     SetWorldPose
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:103:9: error: ‘math’ has not been declared
+  103 |         math::Pose  target_pose(math::Vector3(a*(field_length_/2.0-0.02), pos_y, 0.12), math::Quaternion(0,0,0));
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:104:39: error: ‘target_pose’ was not declared in this scope
+  104 |         football_model_->SetWorldPose(target_pose);
+      |                                       ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:105:39: error: ‘math’ has not been declared
+  105 |         football_model_->SetLinearVel(math::Vector3::Zero);
+      |                                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:109:9: error: ‘math’ has not been declared
+  109 |         math::Pose  target_pose(math::Vector3(pos_x, b*(field_width_/2.0 - 0.02), 0.12), math::Quaternion(0,0,0));
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:110:39: error: ‘target_pose’ was not declared in this scope
+  110 |         football_model_->SetWorldPose(target_pose);
+      |                                       ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:111:39: error: ‘math’ has not been declared
+  111 |         football_model_->SetLinearVel(math::Vector3::Zero);
+      |                                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp: In member function ‘void gazebo::BallGazebo::set_ball_pos(const ResetInfo&)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:117:5: error: ‘math’ has not been declared
+  117 |     math::Pose _ball_pos=math::Pose::Zero;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:126:13: error: ‘_ball_pos’ was not declared in this scope; did you mean ‘set_ball_pos’?
+  126 |             _ball_pos.Set(math::Vector3(_msg.ball_x*CM2M_CONVERSION,_msg.ball_y*CM2M_CONVERSION,0),math::Vector3::Zero);
+      |             ^~~~~~~~~
+      |             set_ball_pos
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:126:27: error: ‘math’ has not been declared
+  126 |             _ball_pos.Set(math::Vector3(_msg.ball_x*CM2M_CONVERSION,_msg.ball_y*CM2M_CONVERSION,0),math::Vector3::Zero);
+      |                           ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:126:100: error: ‘math’ has not been declared
+  126 |             _ball_pos.Set(math::Vector3(_msg.ball_x*CM2M_CONVERSION,_msg.ball_y*CM2M_CONVERSION,0),math::Vector3::Zero);
+      |                                                                                                    ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/ball_gazebo.cpp:127:39: error: ‘_ball_pos’ was not declared in this scope; did you mean ‘set_ball_pos’?
+  127 |         football_model_->SetWorldPose(_ball_pos);
+      |                                       ^~~~~~~~~
+      |                                       set_ball_pos
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:9:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:53:8: error: ‘math’ does not name a type
+   53 |        math::Vector3    position;
+      |        ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:54:8: error: ‘math’ does not name a type
+   54 |        math::Quaternion orient;
+      |        ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:58:8: error: ‘math’ does not name a type
+   58 |        math::Vector3    linear;
+      |        ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:59:8: error: ‘math’ does not name a type
+   59 |        math::Vector3    angular;
+      |        ^~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:9:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:111:9: error: ‘math’ does not name a type
+  111 |         math::Vector3               desired_rot_vector_;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:112:9: error: ‘math’ does not name a type
+  112 |         math::Vector3               desired_trans_vector_;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:113:9: error: ‘math’ does not name a type
+  113 |         math::Vector3               nubot_ball_vec_;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:114:9: error: ‘math’ does not name a type
+  114 |         math::Vector3               kick_vector_world_;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:115:9: error: ‘math’ does not name a type
+  115 |         math::Rand                  rand_;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:196:31: error: ‘math’ has not been declared
+  196 |         void nubot_locomotion(math::Vector3 linear_vel_vector, math::Vector3 angular_vel_vector);
+      |                               ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/nubot_gazebo.h:196:64: error: ‘math’ has not been declared
+  196 |         void nubot_locomotion(math::Vector3 linear_vel_vector, math::Vector3 angular_vel_vector);
+      |                                                                ^~~~
+In file included from /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:10:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:32:22: error: ‘math’ has not been declared
+   32 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2); // vectors' angle range [-PI, PI]
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:32:45: error: ‘math’ has not been declared
+   32 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2); // vectors' angle range [-PI, PI]
+      |                                             ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:32:66: error: expression list treated as compound expression in initializer [-fpermissive]
+   32 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2); // vectors' angle range [-PI, PI]
+      |                                                                  ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:33:22: error: ‘math’ has not been declared
+   33 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector); // vectors' angle range [-PI, PI]
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:33:54: error: ‘math’ has not been declared
+   33 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector); // vectors' angle range [-PI, PI]
+      |                                                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:33:81: error: expression list treated as compound expression in initializer [-fpermissive]
+   33 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector); // vectors' angle range [-PI, PI]
+      |                                                                                 ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:34:21: error: ‘math’ has not been declared
+   34 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector);   // return angle range [-PI,PI]
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:34:53: error: ‘math’ has not been declared
+   34 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector);   // return angle range [-PI,PI]
+      |                                                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:34:80: error: expression list treated as compound expression in initializer [-fpermissive]
+   34 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector);   // return angle range [-PI,PI]
+      |                                                                                ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:35:22: error: ‘math’ has not been declared
+   35 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector);  // return angle range [0, 2*PI]
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:35:54: error: ‘math’ has not been declared
+   35 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector);  // return angle range [0, 2*PI]
+      |                                                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:35:81: error: expression list treated as compound expression in initializer [-fpermissive]
+   35 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector);  // return angle range [0, 2*PI]
+      |                                                                                 ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:37:8: error: redefinition of ‘double get_cos_angle’
+   37 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2)
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:32:8: note: ‘double get_cos_angle’ previously defined here
+   32 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2); // vectors' angle range [-PI, PI]
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:37:22: error: ‘math’ has not been declared
+   37 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2)
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:37:45: error: ‘math’ has not been declared
+   37 | double get_cos_angle(math::Vector3 vector1, math::Vector3 vector2)
+      |                                             ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:44:8: error: redefinition of ‘double get_sin_angle’
+   44 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector)
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:33:8: note: ‘double get_sin_angle’ previously defined here
+   33 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector); // vectors' angle range [-PI, PI]
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:44:22: error: ‘math’ has not been declared
+   44 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector)
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:44:54: error: ‘math’ has not been declared
+   44 | double get_sin_angle(math::Vector3 reference_vector, math::Vector3 target_vector)
+      |                                                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:52:8: error: redefinition of ‘double get_angle_PI’
+   52 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector) // return angle range [-PI,PI]
+      |        ^~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:34:8: note: ‘double get_angle_PI’ previously defined here
+   34 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector);   // return angle range [-PI,PI]
+      |        ^~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:52:21: error: ‘math’ has not been declared
+   52 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector) // return angle range [-PI,PI]
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:52:53: error: ‘math’ has not been declared
+   52 | double get_angle_PI(math::Vector3 reference_vector, math::Vector3 target_vector) // return angle range [-PI,PI]
+      |                                                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:60:8: error: redefinition of ‘double get_angle_2PI’
+   60 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector)  // return angle range [0, 2*PI]
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:35:8: note: ‘double get_angle_2PI’ previously defined here
+   35 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector);  // return angle range [0, 2*PI]
+      |        ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:60:22: error: ‘math’ has not been declared
+   60 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector)  // return angle range [0, 2*PI]
+      |                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/include/vector_angle.h:60:54: error: ‘math’ has not been declared
+   60 | double get_angle_2PI(math::Vector3 reference_vector, math::Vector3 target_vector)  // return angle range [0, 2*PI]
+      |                                                      ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:18:7: error: ‘math’ does not name a type
+   18 | const math::Vector3 kick_vector_robot(1,0,0);    // assume the normalized vector from origin to kicking mechanism in robot refercence frame
+      |       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In constructor ‘gazebo::NubotGazebo::NubotGazebo()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:30:5: error: ‘desired_rot_vector_’ was not declared in this scope
+   30 |     desired_rot_vector_ = ZERO_VECTOR;
+      |     ^~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: error: ‘math’ has not been declared
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: note: in definition of macro ‘ZERO_VECTOR’
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:31:5: error: ‘desired_trans_vector_’ was not declared in this scope
+   31 |     desired_trans_vector_ = ZERO_VECTOR;
+      |     ^~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: error: ‘math’ has not been declared
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: note: in definition of macro ‘ZERO_VECTOR’
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:32:5: error: ‘nubot_ball_vec_’ was not declared in this scope; did you mean ‘nubot_ball_vec_len_’?
+   32 |     nubot_ball_vec_ = math::Vector3(1,0,0);
+      |     ^~~~~~~~~~~~~~~
+      |     nubot_ball_vec_len_
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:32:23: error: ‘math’ has not been declared
+   32 |     nubot_ball_vec_ = math::Vector3(1,0,0);
+      |                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:33:5: error: ‘kick_vector_world_’ was not declared in this scope
+   33 |     kick_vector_world_ = kick_vector_robot;
+      |     ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:33:26: error: ‘kick_vector_robot’ was not declared in this scope
+   33 |     kick_vector_world_ = kick_vector_robot;
+      |                          ^~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In destructor ‘virtual gazebo::NubotGazebo::~NubotGazebo()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:72:20: error: ‘DisconnectWorldUpdateBegin’ is not a member of ‘gazebo::event::Events’
+   72 |     event::Events::DisconnectWorldUpdateBegin(update_connection_);
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘virtual void gazebo::NubotGazebo::Load(gazebo::physics::ModelPtr, sdf::v9::ElementPtr)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:129:27: error: ‘class gazebo::physics::World’ has no member named ‘GetModel’
+  129 |     ball_model_ = world_->GetModel(ball_name_);
+      |                           ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘virtual void gazebo::NubotGazebo::Reset()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:183:5: error: ‘desired_rot_vector_’ was not declared in this scope
+  183 |     desired_rot_vector_ = ZERO_VECTOR;
+      |     ^~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: error: ‘math’ has not been declared
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: note: in definition of macro ‘ZERO_VECTOR’
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:184:5: error: ‘desired_trans_vector_’ was not declared in this scope
+  184 |     desired_trans_vector_ = ZERO_VECTOR;
+      |     ^~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: error: ‘math’ has not been declared
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:14:21: note: in definition of macro ‘ZERO_VECTOR’
+   14 | #define ZERO_VECTOR math::Vector3::Zero
+      |                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:185:5: error: ‘nubot_ball_vec_’ was not declared in this scope; did you mean ‘nubot_ball_vec_len_’?
+  185 |     nubot_ball_vec_ = math::Vector3(1,0,0);
+      |     ^~~~~~~~~~~~~~~
+      |     nubot_ball_vec_len_
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:185:23: error: ‘math’ has not been declared
+  185 |     nubot_ball_vec_ = math::Vector3(1,0,0);
+      |                       ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:186:5: error: ‘kick_vector_world_’ was not declared in this scope
+  186 |     kick_vector_world_ = kick_vector_robot;
+      |     ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:186:26: error: ‘kick_vector_robot’ was not declared in this scope
+  186 |     kick_vector_world_ = kick_vector_robot;
+      |                          ^~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::model_states_CB(const ConstPtr&)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:243:28: error: ‘class gazebo::physics::World’ has no member named ‘GetModelCount’; did you mean ‘ModelCount’?
+  243 |     for(int i=0; i<world_->GetModelCount() ;i++)
+      |                            ^~~~~~~~~~~~~
+      |                            ModelCount
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘bool gazebo::NubotGazebo::update_model_info()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:291:26: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  291 |         ball_state_.pose.position.x     = model_states_.pose[ball_index_].position.x;
+      |                          ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:292:26: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  292 |         ball_state_.pose.position.y     = model_states_.pose[ball_index_].position.y;
+      |                          ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:293:26: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  293 |         ball_state_.pose.position.z     = model_states_.pose[ball_index_].position.z;
+      |                          ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:294:26: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  294 |         ball_state_.pose.orient.w       = model_states_.pose[ball_index_].orientation.w;
+      |                          ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:295:26: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  295 |         ball_state_.pose.orient.x       = model_states_.pose[ball_index_].orientation.x;
+      |                          ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:296:26: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  296 |         ball_state_.pose.orient.y       = model_states_.pose[ball_index_].orientation.y;
+      |                          ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:297:26: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  297 |         ball_state_.pose.orient.z       = model_states_.pose[ball_index_].orientation.z;
+      |                          ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:298:27: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  298 |         ball_state_.twist.linear.x      = model_states_.twist[ball_index_].linear.x;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:299:27: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  299 |         ball_state_.twist.linear.y      = model_states_.twist[ball_index_].linear.y;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:300:27: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  300 |         ball_state_.twist.linear.z      = model_states_.twist[ball_index_].linear.z;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:301:27: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  301 |         ball_state_.twist.angular.x     = model_states_.twist[ball_index_].angular.x;
+      |                           ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:302:27: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  302 |         ball_state_.twist.angular.y     = model_states_.twist[ball_index_].angular.y;
+      |                           ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:303:27: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  303 |         ball_state_.twist.angular.z     = model_states_.twist[ball_index_].angular.z;
+      |                           ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:306:27: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  306 |         robot_state_.pose.position.x    = model_states_.pose[robot_index_].position.x;
+      |                           ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:307:27: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  307 |         robot_state_.pose.position.y    = model_states_.pose[robot_index_].position.y;
+      |                           ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:308:27: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  308 |         robot_state_.pose.position.z    = model_states_.pose[robot_index_].position.z;
+      |                           ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:309:27: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  309 |         robot_state_.pose.orient.w      = model_states_.pose[robot_index_].orientation.w;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:310:27: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  310 |         robot_state_.pose.orient.x      = model_states_.pose[robot_index_].orientation.x;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:311:27: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  311 |         robot_state_.pose.orient.y      = model_states_.pose[robot_index_].orientation.y;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:312:27: error: ‘struct gazebo::Pose’ has no member named ‘orient’
+  312 |         robot_state_.pose.orient.z      = model_states_.pose[robot_index_].orientation.z;
+      |                           ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:313:28: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  313 |         robot_state_.twist.linear.x     = model_states_.twist[robot_index_].linear.x;
+      |                            ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:314:28: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  314 |         robot_state_.twist.linear.y     = model_states_.twist[robot_index_].linear.y;
+      |                            ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:315:28: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  315 |         robot_state_.twist.linear.z     = model_states_.twist[robot_index_].linear.z;
+      |                            ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:316:28: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  316 |         robot_state_.twist.angular.x    = model_states_.twist[robot_index_].angular.x;
+      |                            ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:317:28: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  317 |         robot_state_.twist.angular.y    = model_states_.twist[robot_index_].angular.y;
+      |                            ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:318:28: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  318 |         robot_state_.twist.angular.z    = model_states_.twist[robot_index_].angular.z;
+      |                            ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:321:9: error: ‘nubot_ball_vec_’ was not declared in this scope; did you mean ‘nubot_ball_vec_len_’?
+  321 |         nubot_ball_vec_ = ball_state_.pose.position - robot_state_.pose.position;
+      |         ^~~~~~~~~~~~~~~
+      |         nubot_ball_vec_len_
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:321:44: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  321 |         nubot_ball_vec_ = ball_state_.pose.position - robot_state_.pose.position;
+      |                                            ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:321:73: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  321 |         nubot_ball_vec_ = ball_state_.pose.position - robot_state_.pose.position;
+      |                                                                         ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:325:9: error: ‘math’ has not been declared
+  325 |         math::Quaternion    rotation_quaternion = robot_state_.pose.orient;
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:326:9: error: ‘math’ has not been declared
+  326 |         math::Matrix3       RotationMatrix3 = rotation_quaternion.GetAsMatrix3();
+      |         ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:327:9: error: ‘kick_vector_world_’ was not declared in this scope
+  327 |         kick_vector_world_ = RotationMatrix3 * kick_vector_robot; // vector from nubot origin to kicking mechanism in world frame
+      |         ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:327:30: error: ‘RotationMatrix3’ was not declared in this scope
+  327 |         kick_vector_world_ = RotationMatrix3 * kick_vector_robot; // vector from nubot origin to kicking mechanism in world frame
+      |                              ^~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:327:48: error: ‘kick_vector_robot’ was not declared in this scope
+  327 |         kick_vector_world_ = RotationMatrix3 * kick_vector_robot; // vector from nubot origin to kicking mechanism in world frame
+      |                                                ^~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘double gazebo::NubotGazebo::noise(double, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:341:8: error: ‘math’ has not been declared
+  341 |     if(math::equal<double>(scale, 0.0))
+      |        ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:341:20: error: expected primary-expression before ‘double’
+  341 |     if(math::equal<double>(scale, 0.0))
+      |                    ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:341:20: error: expected ‘)’ before ‘double’
+  341 |     if(math::equal<double>(scale, 0.0))
+      |       ~            ^~~~~~
+      |                    )
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:345:12: error: ‘rand_’ was not declared in this scope; did you mean ‘rand_r’?
+  345 |         if(rand_.GetIntUniform(0,10) <= (int)10.0*probability)
+      |            ^~~~~
+      |            rand_r
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::message_publish()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:378:13: error: ‘math’ has not been declared
+  378 |             math::Quaternion _rot_qua(_robot_pose.orientation.w, _robot_pose.orientation.x,
+      |             ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:380:37: error: ‘_rot_qua’ was not declared in this scope
+  380 |             double _heading_theta = _rot_qua.GetYaw();
+      |                                     ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:402:13: error: ‘math’ has not been declared
+  402 |             math::Quaternion _rot_qua(_opponent_pose.orientation.w, _opponent_pose.orientation.x,
+      |             ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:404:37: error: ‘_rot_qua’ was not declared in this scope
+  404 |             double _heading_theta = _rot_qua.GetYaw();
+      |                                     ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: At global scope:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:423:36: error: variable or field ‘nubot_locomotion’ declared void
+  423 | void NubotGazebo::nubot_locomotion(math::Vector3 linear_vel_vector, math::Vector3 angular_vel_vector)
+      |                                    ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:423:36: error: ‘math’ has not been declared
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:423:69: error: ‘math’ has not been declared
+  423 | void NubotGazebo::nubot_locomotion(math::Vector3 linear_vel_vector, math::Vector3 angular_vel_vector)
+      |                                                                     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::vel_cmd_CB(const ConstPtr&)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:448:5: error: ‘math’ has not been declared
+  448 |     math::Vector3 Vx_nubot = Vx_cmd_ * kick_vector_world_;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:449:5: error: ‘math’ has not been declared
+  449 |     math::Vector3 Vy_nubot = Vy_cmd_ * (math::Vector3(0,0,1).Cross(kick_vector_world_));    // velocity with reference to nubot
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:450:5: error: ‘math’ has not been declared
+  450 |     math::Vector3 linear_vector = Vx_nubot + Vy_nubot;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:451:5: error: ‘math’ has not been declared
+  451 |     math::Vector3 angular_vector(0,0,w_cmd_);
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:456:26: error: ‘linear_vector’ was not declared in this scope
+  456 |         nubot_locomotion(linear_vector, angular_vector);
+      |                          ^~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:456:41: error: ‘angular_vector’ was not declared in this scope
+  456 |         nubot_locomotion(linear_vector, angular_vector);
+      |                                         ^~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::dribble_ball()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:521:5: error: ‘math’ has not been declared
+  521 |     math::Quaternion    target_rot = robot_state_.pose.orient;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:522:5: error: ‘math’ has not been declared
+  522 |     math::Vector3       relative_pos = kick_vector_world_* 0.43;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:523:5: error: ‘math’ has not been declared
+  523 |     math::Vector3       target_pos;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:525:9: error: ‘target_pos’ was not declared in this scope; did you mean ‘fgetpos’?
+  525 |         target_pos = -(robot_state_.pose.position + relative_pos);
+      |         ^~~~~~~~~~
+      |         fgetpos
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:525:42: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  525 |         target_pos = -(robot_state_.pose.position + relative_pos);
+      |                                          ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:525:53: error: ‘relative_pos’ was not declared in this scope
+  525 |         target_pos = -(robot_state_.pose.position + relative_pos);
+      |                                                     ^~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:527:9: error: ‘target_pos’ was not declared in this scope; did you mean ‘fgetpos’?
+  527 |         target_pos = robot_state_.pose.position + relative_pos;
+      |         ^~~~~~~~~~
+      |         fgetpos
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:527:40: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  527 |         target_pos = robot_state_.pose.position + relative_pos;
+      |                                        ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:527:51: error: ‘relative_pos’ was not declared in this scope
+  527 |         target_pos = robot_state_.pose.position + relative_pos;
+      |                                                   ^~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:529:5: error: ‘target_pos’ was not declared in this scope; did you mean ‘fgetpos’?
+  529 |     target_pos.z = 0.12;
+      |     ^~~~~~~~~~
+      |     fgetpos
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:531:5: error: ‘math’ has not been declared
+  531 |     math::Pose          target_pose(target_pos, target_rot);
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:532:31: error: ‘math’ has not been declared
+  532 |     ball_model_->SetLinearVel(math::Vector3(0,0,0));
+      |                               ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:533:31: error: ‘target_pose’ was not declared in this scope
+  533 |     ball_model_->SetWorldPose(target_pose);
+      |                               ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:534:23: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  534 |     ball_state_.twist.linear = robot_state_.twist.linear;
+      |                       ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:534:51: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  534 |     ball_state_.twist.linear = robot_state_.twist.linear;
+      |                                                   ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::kick_ball(int, double)’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:559:5: error: ‘math’ has not been declared
+  559 |     math::Vector3 kick_vector_planar(kick_vector_world_.x, kick_vector_world_.y, 0.0);
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:560:5: error: ‘math’ has not been declared
+  560 |     math::Vector3 vel_vector;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:566:13: error: ‘vel_vector’ was not declared in this scope
+  566 |             vel_vector = -kick_vector_planar * vel2;
+      |             ^~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:566:27: error: ‘kick_vector_planar’ was not declared in this scope
+  566 |             vel_vector = -kick_vector_planar * vel2;
+      |                           ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:568:13: error: ‘vel_vector’ was not declared in this scope
+  568 |             vel_vector = kick_vector_planar * vel2;
+      |             ^~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:568:26: error: ‘kick_vector_planar’ was not declared in this scope
+  568 |             vel_vector = kick_vector_planar * vel2;
+      |                          ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:570:35: error: ‘vel_vector’ was not declared in this scope
+  570 |         ball_model_->SetLinearVel(vel_vector);
+      |                                   ^~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:580:48: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  580 |         nubot::DPoint point1(robot_state_.pose.position.x,robot_state_.pose.position.y);
+      |                                                ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:580:77: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  580 |         nubot::DPoint point1(robot_state_.pose.position.x,robot_state_.pose.position.y);
+      |                                                                             ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:581:48: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  581 |         nubot::DPoint point2(robot_state_.pose.position.x + kick_vector_world_.x,
+      |                                                ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:581:61: error: ‘kick_vector_world_’ was not declared in this scope
+  581 |         nubot::DPoint point2(robot_state_.pose.position.x + kick_vector_world_.x,
+      |                                                             ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:582:48: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  582 |                              robot_state_.pose.position.y + kick_vector_world_.y);
+      |                                                ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:583:47: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  583 |         nubot::DPoint point3(ball_state_.pose.position.x,ball_state_.pose.position.y);
+      |                                               ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:583:75: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  583 |         nubot::DPoint point3(ball_state_.pose.position.x,ball_state_.pose.position.y);
+      |                                                                           ^~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:598:13: error: ‘math’ has not been declared
+  598 |             math::Vector3 kick_vector;
+      |             ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:600:17: error: ‘kick_vector’ was not declared in this scope
+  600 |                 kick_vector = math::Vector3(-vx*kick_vector_world_.x, -vx*kick_vector_world_.y, b*vx);
+      |                 ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:600:31: error: ‘math’ has not been declared
+  600 |                 kick_vector = math::Vector3(-vx*kick_vector_world_.x, -vx*kick_vector_world_.y, b*vx);
+      |                               ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:602:17: error: ‘kick_vector’ was not declared in this scope
+  602 |                 kick_vector = math::Vector3(vx*kick_vector_world_.x, vx*kick_vector_world_.y, b*vx);
+      |                 ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:602:31: error: ‘math’ has not been declared
+  602 |                 kick_vector = math::Vector3(vx*kick_vector_world_.x, vx*kick_vector_world_.y, b*vx);
+      |                               ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:603:39: error: ‘kick_vector’ was not declared in this scope
+  603 |             ball_model_->SetLinearVel(kick_vector);
+      |                                       ^~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘bool gazebo::NubotGazebo::get_is_hold_ball()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:617:5: error: ‘math’ has not been declared
+  617 |     math::Vector3 norm = nubot_ball_vec_;
+      |     ^~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:618:10: error: overloaded function with no contextual type information
+  618 |     norm.z=0.0; norm.Normalize();
+      |          ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:618:22: error: overloaded function with no contextual type information
+  618 |     norm.z=0.0; norm.Normalize();
+      |                      ^~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:619:5: error: ‘kick_vector_world_’ was not declared in this scope
+  619 |     kick_vector_world_.z=0.0;
+      |     ^~~~~~~~~~~~~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:620:63: error: ‘get_angle_PI’ cannot be used as a function
+  620 |     angle_error_degree_ = get_angle_PI(kick_vector_world_,norm)*(180/PI);
+      |                                                               ^
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘bool gazebo::NubotGazebo::get_nubot_stuck()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:645:39: error: ‘desired_trans_vector_’ was not declared in this scope; did you mean ‘desired_trans_length’?
+  645 |         double desired_trans_length = desired_trans_vector_.GetLength();
+      |                                       ^~~~~~~~~~~~~~~~~~~~~
+      |                                       desired_trans_length
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:646:39: error: ‘desired_rot_vector_’ was not declared in this scope; did you mean ‘desired_rot_length’?
+  646 |         double desired_rot_length   = desired_rot_vector_.z>0 ?
+      |                                       ^~~~~~~~~~~~~~~~~~~
+      |                                       desired_rot_length
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:648:58: error: ‘struct gazebo::Twist’ has no member named ‘linear’
+  648 |         double actual_trans_length  = robot_state_.twist.linear.GetLength();
+      |                                                          ^~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:649:58: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  649 |         double actual_rot_length    = robot_state_.twist.angular.z>0 ?
+      |                                                          ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:650:40: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  650 |                     robot_state_.twist.angular.z : -robot_state_.twist.angular.z;
+      |                                        ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:650:72: error: ‘struct gazebo::Twist’ has no member named ‘angular’
+  650 |                     robot_state_.twist.angular.z : -robot_state_.twist.angular.z;
+      |                                                                        ^~~~~~~
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp: In member function ‘void gazebo::NubotGazebo::nubot_be_control()’:
+/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src/nubot_gazebo/src/nubot_gazebo.cpp:725:26: error: ‘struct gazebo::Pose’ has no member named ‘position’
+  725 |     if(robot_state_.pose.position.z < 0.2)          // not in the air
+      |                          ^~~~~~~~
+make[2]: *** [nubot_gazebo/CMakeFiles/rival_gazebo.dir/build.make:63: nubot_gazebo/CMakeFiles/rival_gazebo.dir/src/rival_gazebo.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:4300: nubot_gazebo/CMakeFiles/rival_gazebo.dir/all] Error 2
+make[2]: *** [nubot_gazebo/CMakeFiles/ball_gazebo.dir/build.make:63: nubot_gazebo/CMakeFiles/ball_gazebo.dir/src/ball_gazebo.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:4202: nubot_gazebo/CMakeFiles/ball_gazebo.dir/all] Error 2
+make[2]: *** [nubot_gazebo/CMakeFiles/nubot_gazebo.dir/build.make:63: nubot_gazebo/CMakeFiles/nubot_gazebo.dir/src/nubot_gazebo.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:4398: nubot_gazebo/CMakeFiles/nubot_gazebo.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2
+Base path: /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot
+Source space: /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/src
+Build space: /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/build
+Devel space: /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/devel
+Install space: /mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/install
+####
+#### Running command: "make cmake_check_build_system" in "/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/build"
+####
+####
+#### Running command: "make -j12 -l12" in "/mnt/c/Users/Hello/OneDrive/Documents/Projects/BCI Multi robot/BCI_Multi_Robot/build"
+####
+Invoking "make -j12 -l12" failed
