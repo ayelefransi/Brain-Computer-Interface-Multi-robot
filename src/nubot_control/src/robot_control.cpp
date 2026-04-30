@@ -21,6 +21,8 @@ Robot_Control::Robot_Control(int argc, char **argv)
     
     consensus_pub_      = nh_.advertise<nubot_common::ConsensusVote>("nubotcontrol/consensus_votes",10);
     consensus_sub_      = nh_.subscribe("nubotcontrol/consensus_votes", 10, &Robot_Control::updateConsensus_, this);
+    
+    marl_sub_           = nh_.subscribe("/marl/recommend_strategy", 1, &Robot_Control::updateMARLinfo_, this);
 
     gazeboinfo_sub_=new message_filters::Subscriber<nubot_common::GazeboInfo>(nh_, robot_name+"/nubot_gazebo/gazebo_info",1);
     allocationinfo_sub_=new message_filters::Subscriber<nubot_common::AllocationInfo>(nh_, "BCI_control/allocation_info",1);
@@ -33,6 +35,7 @@ Robot_Control::Robot_Control(int argc, char **argv)
     gazebo_info_.myID = atoi(environment);
     ball_state_ = OUR_DRIBBLE;
     recommend_strategy_=NO_STRATEGY;
+    marl_strategy_ = NO_STRATEGY;
     bcicontrol_info_.stopORstart=STOPROBOT;
     final_strategy_=REGIONAL;
     max_vel_=MAXVEL;
@@ -169,6 +172,11 @@ void Robot_Control::updateConsensus_(const nubot_common::ConsensusVote::ConstPtr
     m_consensus_->updateVote(*_vote_msg);
 }
 
+void Robot_Control::updateMARLinfo_(const nubot_common::StrategyInfo::ConstPtr & _msg)
+{
+    marl_strategy_ = _msg->recommend_strategy;
+}
+
 void Robot_Control::updateBCIinfo_(const nubot_common::BCIInfo &_bci_msg)
 {
     if(_bci_msg.isreset)
@@ -197,8 +205,18 @@ void Robot_Control::updateBCIinfo_(const nubot_common::BCIInfo &_bci_msg)
         singleControl_();
     else if(bcicontrol_info_.selectStrategy==STRATEGY_ATTACK)
     {
+        float alpha = _bci_msg.intent_confidence;
         if(bcicontrol_info_.attackMode!=NO_STRATEGY)
-            final_strategy_=bcicontrol_info_.attackMode;
+        {
+            if (alpha > 0.0f && alpha < 0.6f && marl_strategy_ != NO_STRATEGY) {
+                ROS_WARN("Low BCI confidence %f, defaulting to MARL.", alpha);
+                final_strategy_ = marl_strategy_;
+            } else {
+                final_strategy_=bcicontrol_info_.attackMode;
+            }
+        }
+        else if(marl_strategy_ != NO_STRATEGY)
+            final_strategy_ = marl_strategy_;
         else
             final_strategy_=recommend_strategy_;
             
@@ -207,8 +225,18 @@ void Robot_Control::updateBCIinfo_(const nubot_common::BCIInfo &_bci_msg)
     }
     else if(bcicontrol_info_.selectStrategy==STRATEGY_DEFEND)
     {
+        float alpha = _bci_msg.intent_confidence;
         if(bcicontrol_info_.defendMode!=NO_STRATEGY)
-            final_strategy_=bcicontrol_info_.defendMode;
+        {
+            if (alpha > 0.0f && alpha < 0.6f && marl_strategy_ != NO_STRATEGY) {
+                ROS_WARN("Low BCI confidence %f, defaulting to MARL.", alpha);
+                final_strategy_ = marl_strategy_;
+            } else {
+                final_strategy_=bcicontrol_info_.defendMode;
+            }
+        }
+        else if(marl_strategy_ != NO_STRATEGY)
+            final_strategy_ = marl_strategy_;
         else
             final_strategy_=recommend_strategy_;
             

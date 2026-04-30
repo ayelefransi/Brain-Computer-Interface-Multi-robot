@@ -1,15 +1,10 @@
-version: '3.8'
-
 services:
   bci-robot:
     build: .
     container_name: bci_multi_robot
     environment:
-      - DISPLAY=${DISPLAY:-host.docker.internal:0}
       - QT_X11_NO_MITSHM=1
-      - LIBGL_ALWAYS_SOFTWARE=1
-    volumes:
-      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - GAZEBO_MODEL_DATABASE_URI=
     ports:
       - "9090:9090"
     privileged: true

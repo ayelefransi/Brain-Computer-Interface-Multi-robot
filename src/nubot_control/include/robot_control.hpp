@@ -30,6 +30,7 @@ public:
     ros::Subscriber  bciinfo_sub_;
 //    ros::Subscriber  allocationinfo_sub_;
     ros::Subscriber  consensus_sub_;
+    ros::Subscriber  marl_sub_;
 
     ros::Publisher   velcmd_pub_;
     ros::Publisher   strategy_pub_;
@@ -59,6 +60,7 @@ public:
     char ball_state_;
     char recommend_strategy_;
     char final_strategy_;
+    char marl_strategy_;
     vector<float> payoff_;
     bool wait_human_strategy_;
     bool message_lock_;
@@ -71,6 +73,7 @@ public:
 
     void  updateRobotinfo_(const nubot_common::GazeboInfo::ConstPtr & _gazebo_msg, const nubot_common::AllocationInfo::ConstPtr & _allocation_msg);
     void  updateBCIinfo_(const nubot_common::BCIInfo & _bci_msg);
+    void  updateMARLinfo_(const nubot_common::StrategyInfo::ConstPtr & _msg);
     void  updateConsensus_(const nubot_common::ConsensusVote::ConstPtr & _vote_msg);
     void  loopControl_(const ros::TimerEvent& event);
     char  getStrategy_(char _ball_state);

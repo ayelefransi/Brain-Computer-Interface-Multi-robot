@@ -8,3 +8,5 @@ char      attackmode
 char      defendmode
 char      selectrobot
 char      robotmode
+float32   intent_confidence
+string    raw_signal_features
