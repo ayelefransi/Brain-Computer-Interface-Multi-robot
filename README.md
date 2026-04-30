@@ -623,4 +623,4 @@ docker-compose up --build          # Rebuilds only changed layers
 
 ## Video Demo
 
-<div align=center><img src="image/video.gif"></div>
+
