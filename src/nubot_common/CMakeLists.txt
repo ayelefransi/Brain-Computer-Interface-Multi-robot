@@ -35,6 +35,7 @@ BCIInfo.msg
 AllocationInfo.msg
 ResetInfo.msg
 ConsensusVote.msg
+GameState.msg
 )
 
 add_service_files(DIRECTORY srv FILES Dribble.srv BallHandle.srv Shoot.srv)

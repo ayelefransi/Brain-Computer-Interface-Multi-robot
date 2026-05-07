@@ -67,6 +67,22 @@ public:
     bool isReset_;
     float  max_vel_;
 
+    // Ball passing state
+    ros::Time pass_cooldown_;
+    bool is_pass_in_progress_;
+    int  pass_target_id_;
+
+    // Stuck detection & autonomous recovery
+    DPoint last_pos_;
+    ros::Time stuck_check_time_;
+    int  stuck_ticks_;
+    bool is_recovering_;
+    ros::Time recovery_end_;
+
+    // Auto BCI context switching (attack/defend based on ball position)
+    ros::Time last_context_switch_;
+    char auto_attack_defend_;
+
 public:
     Robot_Control(int argc,char **argv);
     ~Robot_Control();
@@ -92,6 +108,14 @@ public:
     void stopRobot_();
     void catchBall_();
     bool position_(DPoint _target);
+
+    // Ball passing
+    int  evaluatePassTarget_();
+    void passBall_(int target_id);
+
+    // Stuck detection & recovery
+    bool detectStuck_();
+    void recoverFromStuck_();
 };
 
 #endif // _ROBOT_CONTROL_H

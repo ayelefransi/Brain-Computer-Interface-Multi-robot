@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 2.8.3)
+project(opponent_ai)
+find_package(catkin REQUIRED COMPONENTS rospy std_msgs nubot_common gazebo_msgs)
+catkin_package()
+catkin_install_python(PROGRAMS scripts/opponent_controller.py DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})

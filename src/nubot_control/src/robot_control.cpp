@@ -1,4 +1,5 @@
 #include "robot_control.hpp"
+#include <cmath>
 
 using namespace nubot;
 Robot_Control::Robot_Control(int argc, char **argv)
@@ -33,7 +34,7 @@ Robot_Control::Robot_Control(int argc, char **argv)
     m_role_assignment_ = new Role_assignment(gazebo_info_);
     m_consensus_ = new Consensus(gazebo_info_.myID);
     gazebo_info_.myID = atoi(environment);
-    ball_state_ = OUR_DRIBBLE;
+    ball_state_ = FREE_BALL;
     recommend_strategy_=NO_STRATEGY;
     marl_strategy_ = NO_STRATEGY;
     bcicontrol_info_.stopORstart=STOPROBOT;
@@ -41,13 +42,28 @@ Robot_Control::Robot_Control(int argc, char **argv)
     max_vel_=MAXVEL;
     wait_human_strategy_=false;
     if(gazebo_info_.myID==5)
-        gazebo_info_.RobotInfo_.is_robot_valid_=false;
+    {
+        gazebo_info_.RobotInfo_.is_robot_valid_=true;  // Robot 5 is GOALKEEPER, not benched
+        gazebo_info_.RobotInfo_.current_role_=GOALKEEPER;
+    }
     else
         gazebo_info_.RobotInfo_.is_robot_valid_=true;
     payoff_.resize(9,0);
     start_human_strategy_=ros::Time::now();
     message_lock_=false;
     isReset_=false;
+    is_pass_in_progress_=false;
+    pass_target_id_=-1;
+    pass_cooldown_=ros::Time::now();
+
+    // Stuck detection init
+    last_pos_ = DPoint(0.0, 0.0);
+    stuck_check_time_ = ros::Time::now();
+    stuck_ticks_ = 0;
+    is_recovering_ = false;
+    recovery_end_ = ros::Time::now();
+    last_context_switch_ = ros::Time::now();
+    auto_attack_defend_ = STRATEGY_ATTACK;
 }
 
 Robot_Control::~Robot_Control()
@@ -255,6 +271,58 @@ void Robot_Control::loopControl_(const ros::TimerEvent &event)
         return;
     }
 
+    // ── Stuck detection & autonomous recovery ──────────────
+    if(is_recovering_)
+    {
+        if(ros::Time::now() < recovery_end_)
+        {
+            recoverFromStuck_();
+            setVelCommond_();
+            pubInterfaceinfo_();
+            return;
+        }
+        is_recovering_ = false;
+        m_role_assignment_->is_allocated_ = false;
+        ROS_INFO("Robot %d recovered from stuck", gazebo_info_.myID);
+    }
+    if(detectStuck_())
+    {
+        is_recovering_ = true;
+        recovery_end_ = ros::Time::now() + ros::Duration(0.8);
+        ROS_WARN("Robot %d STUCK — initiating recovery", gazebo_info_.myID);
+        ball_state_ = FREE_BALL;
+        m_role_assignment_->is_allocated_ = false;
+        recoverFromStuck_();
+        setVelCommond_();
+        pubInterfaceinfo_();
+        return;
+    }
+
+    // ── Auto BCI context switch (attack/defend by ball pos) ──
+    if((ros::Time::now() - last_context_switch_).toSec() > 3.0)
+    {
+        DPoint ball = gazebo_info_.BallInfo_.ball_global_loc_;
+        if(ball.x_ < -200)
+        {
+            if(auto_attack_defend_ != STRATEGY_DEFEND)
+            {
+                auto_attack_defend_ = STRATEGY_DEFEND;
+                if(final_strategy_ == RADICAL || final_strategy_ == BALANCE)
+                    final_strategy_ = REGIONAL;
+            }
+        }
+        else if(ball.x_ > 200)
+        {
+            if(auto_attack_defend_ != STRATEGY_ATTACK)
+            {
+                auto_attack_defend_ = STRATEGY_ATTACK;
+                if(final_strategy_ == REGIONAL || final_strategy_ == MAN2MAN)
+                    final_strategy_ = BALANCE;
+            }
+        }
+        last_context_switch_ = ros::Time::now();
+    }
+
     bool _tmp_is_all_location=gazebo_info_.RobotInfo_.is_robot_location_;
     for(int i=0; i<gazebo_info_.Teammates_.size(); i++)
         _tmp_is_all_location=_tmp_is_all_location&&gazebo_info_.Teammates_[i].is_robot_location_;
@@ -292,6 +360,13 @@ void Robot_Control::loopControl_(const ros::TimerEvent &event)
         m_role_assignment_->assignment_process_(final_strategy_);
         start_move_=ros::Time::now();
     }
+    // Periodically reassign roles every 0.8 seconds for fast dynamic play
+    else if((ros::Time::now()-start_move_).toSec() > 0.8)
+    {
+        m_role_assignment_->is_allocated_=false;
+        m_role_assignment_->assignment_process_(final_strategy_);
+        start_move_=ros::Time::now();
+    }
     else
     {
         m_role_assignment_->calculate_position_(final_strategy_);
@@ -300,31 +375,30 @@ void Robot_Control::loopControl_(const ros::TimerEvent &event)
         switch (gazebo_info_.RobotInfo_.current_role_)
         {
         case ACTIVE:
-//            _my_target=m_role_assignment_->active_position_(final_strategy_);
             ballhandle.request.enable=1;
-            if(ball_state_==FREE_BALL)
+            // ALWAYS chase ball — no ball_state_ gating
+            catchBall_();
+            gazebo_info_.RobotInfo_.current_action_=CatchBall;
+            break;
+        case PASSIVE:
+        {
+            // SMART PASSIVE: chase ball if close, otherwise position
+            double ball_dist_passive = gazebo_info_.RobotInfo_.robot_loc_.distance(gazebo_info_.BallInfo_.ball_global_loc_);
+            if(ball_dist_passive < 350 && !gazebo_info_.RobotInfo_.is_robot_dribble_)
             {
+                // Close to ball — help chase it
+                ballhandle.request.enable=1;
                 catchBall_();
                 gazebo_info_.RobotInfo_.current_action_=CatchBall;
             }
             else
             {
-                gazebo_info_.RobotInfo_.is_robot_location_=position_(m_role_assignment_->robot_positions_[0]);
-                if(gazebo_info_.RobotInfo_.is_robot_location_)
-                    gazebo_info_.RobotInfo_.current_action_=Positioned;
-                else
-                    gazebo_info_.RobotInfo_.current_action_=AvoidObs;
+                ballhandle.request.enable=0;
+                gazebo_info_.RobotInfo_.is_robot_location_=position_(m_role_assignment_->robot_positions_[1]);
+                gazebo_info_.RobotInfo_.current_action_= gazebo_info_.RobotInfo_.is_robot_location_ ? Positioned : AvoidObs;
             }
             break;
-        case PASSIVE:
-//            _my_target=m_role_assignment_->passive_position_(final_strategy_);
-            ballhandle.request.enable=0;
-            gazebo_info_.RobotInfo_.is_robot_location_=position_(m_role_assignment_->robot_positions_[1]);
-            if(gazebo_info_.RobotInfo_.is_robot_location_)
-                gazebo_info_.RobotInfo_.current_action_=Positioned;
-            else
-                gazebo_info_.RobotInfo_.current_action_=AvoidObs;
-            break;
+        }
         case ASSISTANT:
 //            _my_target=m_role_assignment_->assistant_position_(final_strategy_);
             ballhandle.request.enable=0;
@@ -349,6 +423,47 @@ void Robot_Control::loopControl_(const ros::TimerEvent &event)
             gazebo_info_.RobotInfo_.is_robot_location_=position_(DPoint((gazebo_info_.myID-5)*55-430,-720));
             gazebo_info_.RobotInfo_.current_action_=No_Action;
             break;
+        case GOALKEEPER:
+        {
+            // Goalkeeper: position to cover goal, actively chase ball when close
+            DPoint ball_pos = gazebo_info_.BallInfo_.ball_global_loc_;
+            double ball_dist = gazebo_info_.RobotInfo_.robot_loc_.distance(ball_pos);
+
+            if(gazebo_info_.RobotInfo_.is_robot_dribble_)
+            {
+                // GK has the ball — kick it away toward center field
+                ballhandle.request.enable=1;
+                DPoint clear_target(0, 0);  // Kick toward center
+                shoot.request.strength = 0.8;
+                shoot.request.ShootPos = GOAL_MIDDLE;
+                if(!shoot_client_.call(shoot))
+                    ROS_WARN("GK clear shot failed");
+                else
+                    ROS_INFO("Robot %d (GK) CLEARS the ball!", gazebo_info_.myID);
+                ball_state_ = FREE_BALL;
+                m_role_assignment_->is_allocated_=false;
+            }
+            else if(ball_dist < 200 && ball_pos.x_ < -400)
+            {
+                // Ball is close AND in our half — chase it actively
+                ballhandle.request.enable=1;
+                double thetaofr2b = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, ball_pos);
+                m_behaviour_->move2target(1,2,ball_pos,DPoint(0,0),max_vel_*1.2,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+                m_behaviour_->rotate2AbsOrienation(1,2,thetaofr2b,10,gazebo_info_.RobotInfo_.robot_head_);
+                gazebo_info_.RobotInfo_.current_action_=CatchBall;
+            }
+            else
+            {
+                // Position in goal area, face the ball
+                ballhandle.request.enable=0;
+                gazebo_info_.RobotInfo_.is_robot_location_=position_(m_role_assignment_->robot_positions_[4]);
+                if(gazebo_info_.RobotInfo_.is_robot_location_)
+                    gazebo_info_.RobotInfo_.current_action_=Positioned;
+                else
+                    gazebo_info_.RobotInfo_.current_action_=AvoidObs;
+            }
+            break;
+        }
         }
         setVelCommond_();
     }
@@ -796,7 +911,7 @@ void Robot_Control::calculateArea_(vector<float> &_p_strategy, vector<DPoint> _c
             vector<DPoint> _middle_modify;
             vector<DPoint> _right_modify;
             getConvexhull_(_left_modify,_left_points);
-            getConvexhull_(_middle_modify,_left_points);
+            getConvexhull_(_middle_modify,_middle_points);
             getConvexhull_(_right_modify,_right_points);
 
             _p_strategy.push_back(AreaofPolygon(_left_modify));
@@ -901,6 +1016,14 @@ void Robot_Control::normalization_(vector<float> &_ori_value)
     float _tmp_sum=0;
     for(int i=0; i<_ori_value.size(); i++)
         _tmp_sum+=_ori_value[i];
+    if(_tmp_sum <= 0.0f || std::isnan(_tmp_sum))
+    {
+        // Guard: avoid division by zero / NaN propagation
+        float uniform = _ori_value.size() > 0 ? 1.0f / _ori_value.size() : 0.0f;
+        for(int i=0; i<_ori_value.size(); i++)
+            _ori_value[i] = uniform;
+        return;
+    }
     for(int i=0; i<_ori_value.size(); i++)
         _ori_value[i]=_ori_value[i]/_tmp_sum;
 }
@@ -944,16 +1067,187 @@ void Robot_Control::catchBall_()
 {
     if(gazebo_info_.RobotInfo_.is_robot_dribble_)
     {
-        gazebo_info_.RobotInfo_.is_robot_location_=true;
+        // Target is 100cm PAST the goal line — drive INTO the net, don't stop at line
+        DPoint goal_deep((double)FIELD_XLINE1 + 100.0, 0.0);
+        DPoint goal_line((double)FIELD_XLINE1, 0.0);
+        double dist_to_goal = gazebo_info_.RobotInfo_.robot_loc_.distance(goal_line);
+
+        // Check opponent pressure
+        double nearest_opp_dist = 9999;
+        for(int i=0; i<gazebo_info_.Opponents_.size(); i++)
+        {
+            double d = gazebo_info_.RobotInfo_.robot_loc_.distance(gazebo_info_.Opponents_[i].robot_loc_);
+            if(d < nearest_opp_dist) nearest_opp_dist = d;
+        }
+
+        bool can_pass = (ros::Time::now() - pass_cooldown_).toSec() > 2.0;
+
+        if(dist_to_goal < 550)
+        {
+            // In shooting range — SHOOT and keep driving!
+            // Vary shot placement for unpredictability
+            int shot_targets[] = {GOAL_MIDDLE, GOAL_UPPER, GOAL_LOWER, GOAL_MIDUPPER, GOAL_MIDLOWER};
+            int shot_idx = gazebo_info_.myID % 5;
+            shoot.request.strength = 1.0;
+            shoot.request.ShootPos = shot_targets[shot_idx];
+            if(!shoot_client_.call(shoot))
+                ROS_WARN("Shoot failed");
+            else
+                ROS_INFO("Robot %d SHOOTS at pos %d! (dist %.0f)", gazebo_info_.myID, shot_targets[shot_idx], dist_to_goal);
+
+            // ALSO keep driving toward goal — push the ball in if kick didn't work
+            ballhandle.request.enable=1;
+            double theta = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, goal_deep);
+            m_behaviour_->move2target(1,2,goal_deep,DPoint(0.0,0.0),max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+            m_behaviour_->rotate2AbsOrienation(1,2,theta,10,gazebo_info_.RobotInfo_.robot_head_);
+
+            // If very close, force reset for next play
+            if(dist_to_goal < 150)
+            {
+                ball_state_ = FREE_BALL;
+                gazebo_info_.RobotInfo_.is_robot_location_=false;
+                m_role_assignment_->is_allocated_=false;
+            }
+        }
+        else if(nearest_opp_dist < 200 && can_pass)
+        {
+            int target = evaluatePassTarget_();
+            if(target > 0) { passBall_(target); return; }
+            // No target — dribble through at full speed
+            ballhandle.request.enable=1;
+            double theta = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, goal_deep);
+            m_behaviour_->move2target(1,2,goal_deep,DPoint(0.0,0.0),max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+            m_behaviour_->rotate2AbsOrienation(1,2,theta,10,gazebo_info_.RobotInfo_.robot_head_);
+        }
+        else
+        {
+            // Dribble toward goal — DIRECT movement, full speed
+            ballhandle.request.enable=1;
+            double theta = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, goal_deep);
+            m_behaviour_->move2target(1,2,goal_deep,DPoint(0.0,0.0),max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+            m_behaviour_->rotate2AbsOrienation(1,2,theta,10,gazebo_info_.RobotInfo_.robot_head_);
+        }
         return;
     }
 
-    double thetaofr2b = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.BallInfo_.ball_global_loc_);
-    if(gazebo_info_.BallInfo_.ball_global_loc_.distance(gazebo_info_.RobotInfo_.robot_loc_)>100)
-        m_behaviour_->move2Positionwithobs(1,2,gazebo_info_.BallInfo_.ball_global_loc_,max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+    // Not dribbling — chase the ball AGGRESSIVELY
+    DPoint ball = gazebo_info_.BallInfo_.ball_global_loc_;
+    double dist = ball.distance(gazebo_info_.RobotInfo_.robot_loc_);
+    double thetaofr2b = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, ball);
+
+    // Use DIRECT movement within 300cm (prevents stuck in crowds)
+    if(dist > 300)
+        m_behaviour_->move2Positionwithobs(1,2,ball,max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
     else
-        m_behaviour_->move2target(1,2,gazebo_info_.BallInfo_.ball_global_loc_,DPoint(0,0),max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+        m_behaviour_->move2target(1,2,ball,DPoint(0.0,0.0),max_vel_,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
     m_behaviour_->rotate2AbsOrienation(1,2,thetaofr2b,10,gazebo_info_.RobotInfo_.robot_head_);
+}
+
+int Robot_Control::evaluatePassTarget_()
+{
+    // Evaluate each teammate as a potential pass target
+    // Returns robot ID of best target, or -1 if no valid target
+    int best_target = -1;
+    double best_score = -9999;
+    DPoint my_pos = gazebo_info_.RobotInfo_.robot_loc_;
+    DPoint goal_pos(FIELD_XLINE1, 0);
+
+    for(int i=0; i<gazebo_info_.Teammates_.size(); i++)
+    {
+        if(!gazebo_info_.Teammates_[i].is_robot_valid_)
+            continue;
+        if(gazebo_info_.Teammates_[i].current_role_ == SUBSTITUTE)
+            continue;
+
+        DPoint teammate_pos = gazebo_info_.Teammates_[i].robot_loc_;
+        double dist_to_teammate = my_pos.distance(teammate_pos);
+
+        // Skip if too close or too far for a pass
+        if(dist_to_teammate < 150 || dist_to_teammate > 800)
+            continue;
+
+        // Check if pass lane is blocked by opponents
+        bool lane_blocked = false;
+        for(int j=0; j<gazebo_info_.Opponents_.size(); j++)
+        {
+            DPoint opp_pos = gazebo_info_.Opponents_[j].robot_loc_;
+            // Simple line-of-sight check: opponent close to midpoint of pass lane
+            DPoint midpoint((my_pos.x_ + teammate_pos.x_)/2, (my_pos.y_ + teammate_pos.y_)/2);
+            double opp_to_lane = opp_pos.distance(midpoint);
+            if(opp_to_lane < 120)
+            {
+                lane_blocked = true;
+                break;
+            }
+        }
+        if(lane_blocked) continue;
+
+        // Score: prefer teammates closer to opponent goal, not too far from ball carrier
+        double dist_to_goal = teammate_pos.distance(goal_pos);
+        double score = -dist_to_goal * 0.5 - dist_to_teammate * 0.3;
+
+        // Bonus for forward passes (teammate is closer to opponent goal than us)
+        if(teammate_pos.x_ > my_pos.x_)
+            score += 200;
+
+        if(score > best_score)
+        {
+            best_score = score;
+            best_target = gazebo_info_.Teammates_[i].robot_id_;
+        }
+    }
+
+    return best_target;
+}
+
+void Robot_Control::passBall_(int target_id)
+{
+    // Find the target teammate position
+    DPoint target_pos;
+    bool found = false;
+    for(int i=0; i<gazebo_info_.Teammates_.size(); i++)
+    {
+        if(gazebo_info_.Teammates_[i].robot_id_ == target_id)
+        {
+            target_pos = gazebo_info_.Teammates_[i].robot_loc_;
+            found = true;
+            break;
+        }
+    }
+    if(!found) return;
+
+    // Face the pass target
+    double theta_to_target = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, target_pos);
+    double heading_error = gazebo_info_.RobotInfo_.robot_head_.radian_ - theta_to_target;
+    while(heading_error > M_PI) heading_error -= 2*M_PI;
+    while(heading_error < -M_PI) heading_error += 2*M_PI;
+
+    if(fabs(heading_error) > 0.3)
+    {
+        // Still rotating to face target — don't kick yet
+        m_behaviour_->rotate2AbsOrienation(1,2,theta_to_target,10,gazebo_info_.RobotInfo_.robot_head_);
+        ballhandle.request.enable=1;
+        return;
+    }
+
+    // Execute the pass — scale strength by distance
+    double dist = gazebo_info_.RobotInfo_.robot_loc_.distance(target_pos);
+    float pass_strength = std::min(0.8f, std::max(0.2f, (float)(dist / 1000.0)));
+
+    shoot.request.strength = pass_strength;
+    shoot.request.ShootPos = GOAL_MIDDLE;  // Use as direction hint
+    if(!shoot_client_.call(shoot))
+        ROS_WARN("Pass service call failed");
+    else
+        ROS_INFO("Robot %d PASSES to Robot %d (strength: %.2f)", gazebo_info_.myID, target_id, pass_strength);
+
+    ball_state_ = FREE_BALL;
+    pass_cooldown_ = ros::Time::now();
+    is_pass_in_progress_ = true;
+    pass_target_id_ = target_id;
+    gazebo_info_.RobotInfo_.is_robot_location_=false;
+    m_role_assignment_->is_allocated_=false;  // Force role reassignment
+    gazebo_info_.RobotInfo_.current_action_=Pass;
 }
 
 bool Robot_Control::position_(DPoint _target)
@@ -970,4 +1264,47 @@ bool Robot_Control::position_(DPoint _target)
     if(fabs(theta_d)>0.1)
         m_behaviour_->rotate2AbsOrienation(1,2,thetaofr2b,10,gazebo_info_.RobotInfo_.robot_head_);
     return false;
+}
+
+bool Robot_Control::detectStuck_()
+{
+    // Check every 0.5 seconds if robot has moved
+    if((ros::Time::now() - stuck_check_time_).toSec() < 0.5)
+        return false;
+
+    double moved = last_pos_.distance(gazebo_info_.RobotInfo_.robot_loc_);
+    stuck_check_time_ = ros::Time::now();
+    last_pos_ = gazebo_info_.RobotInfo_.robot_loc_;
+
+    if(moved < 8.0 && bcicontrol_info_.stopORstart == STARTROBOT)  // Less than 8cm in 0.5s
+        stuck_ticks_++;
+    else
+        stuck_ticks_ = 0;
+
+    // Stuck if not moving for 3+ checks (1.5 seconds)
+    return stuck_ticks_ >= 3;
+}
+
+void Robot_Control::recoverFromStuck_()
+{
+    // Move away from current position at 45° offset from ball direction
+    DPoint ball = gazebo_info_.BallInfo_.ball_global_loc_;
+    double theta = thetaof2p(gazebo_info_.RobotInfo_.robot_loc_, ball);
+    // Add 90° offset to break free from collision cluster
+    double escape_theta = theta + (gazebo_info_.myID % 2 == 0 ? 1.57 : -1.57);
+    double escape_x = gazebo_info_.RobotInfo_.robot_loc_.x_ + cos(escape_theta) * 200.0;
+    double escape_y = gazebo_info_.RobotInfo_.robot_loc_.y_ + sin(escape_theta) * 200.0;
+
+    // Clamp to field
+    double half_l = FIELD_LENGTH / 2.0;
+    double half_w = FIELD_WIDTH / 2.0;
+    if(escape_x > half_l) escape_x = half_l - 50;
+    if(escape_x < -half_l) escape_x = -half_l + 50;
+    if(escape_y > half_w) escape_y = half_w - 50;
+    if(escape_y < -half_w) escape_y = -half_w + 50;
+
+    DPoint escape_target(escape_x, escape_y);
+    m_behaviour_->move2target(1,2,escape_target,DPoint(0.0,0.0),max_vel_*0.8,gazebo_info_.RobotInfo_.robot_loc_,gazebo_info_.RobotInfo_.robot_head_);
+    m_behaviour_->rotate2AbsOrienation(1,2,escape_theta,10,gazebo_info_.RobotInfo_.robot_head_);
+    stuck_ticks_ = 0;
 }

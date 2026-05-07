@@ -135,6 +135,8 @@ const ControlPanel = ({ connected, rosUrl, setRosUrl, onConnect, onDisconnect, o
           <StrategyBtn label="Balance"      active={activeStrategy === 'ATK:Balance'}      disabled={!connected} onClick={() => handleStrategy('ATK:Balance',      1, 5, 0)} />
           <StrategyBtn label="Radical"      active={activeStrategy === 'ATK:Radical'}      disabled={!connected} onClick={() => handleStrategy('ATK:Radical',      1, 6, 0)} />
           <StrategyBtn label="Conservative" active={activeStrategy === 'ATK:Conservative'} disabled={!connected} onClick={() => handleStrategy('ATK:Conservative', 1, 4, 0)} />
+          <StrategyBtn label="Pressing"     active={activeStrategy === 'ATK:Pressing'}     disabled={!connected} onClick={() => handleStrategy('ATK:Pressing',     1, 19, 0)} />
+          <StrategyBtn label="Counter"      active={activeStrategy === 'ATK:Counter'}      disabled={!connected} onClick={() => handleStrategy('ATK:Counter',      1, 20, 0)} />
         </div>
 
         {/* DEFEND row */}

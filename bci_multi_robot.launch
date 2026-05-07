@@ -4,7 +4,14 @@
   <!--load robot_control_node-->
   <node name="robot_control" pkg="nubot_common" type="spawn_robots.sh" output="screen"/>
   <!--load bci_control_node-->
-  <node name="bci_control" pkg="bci_control" type="bci_control_node" output="screen" required="true"/>
+  <node name="bci_control" pkg="bci_control" type="bci_control_node" output="screen" required="false"/>
   <!--load rosbridge for React UI-->
   <include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch" />
+  <!--load game manager (goal detection, scoring, episode lifecycle)-->
+  <node name="game_manager" pkg="game_manager" type="game_manager_node.py" output="screen"/>
+  <!--load opponent AI controller (rule-based rival team)-->
+  <node name="opponent_ai" pkg="opponent_ai" type="opponent_controller.py" output="screen"/>
+  <!--load MARL strategy advisor-->
+  <node name="marl_strategy" pkg="bci_marl" type="marl_strategy_node.py" output="screen"/>
 </launch>
+

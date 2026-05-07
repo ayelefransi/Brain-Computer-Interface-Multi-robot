@@ -7,6 +7,8 @@ import FaultDashboard from './components/FaultDashboard';
 import MetricsDashboard from './components/MetricsDashboard';
 import CollaborationPanel from './components/CollaborationPanel';
 import ScenarioEngine from './components/ScenarioEngine';
+import MatchScoreboard from './components/MatchScoreboard';
+import GameControls from './components/GameControls';
 
 const ROSLIB = window.ROSLIB;
 
@@ -111,9 +113,13 @@ function App() {
       {/* Main Content */}
       <div className="top-section">
         <div className="main-view glass-panel">
-          <FieldDisplay robotPos={robotPos} />
+          <MatchScoreboard rosRef={rosRef} connected={connected} />
+          <FieldDisplay robotPos={robotPos} rosRef={rosRef} connected={connected} />
         </div>
         <div className="side-panel">
+          <div className="glass-panel" style={{ padding: '14px', flex: '0 0 auto' }}>
+            <GameControls rosRef={rosRef} connected={connected} onSendCommand={sendBciCommand} />
+          </div>
           <div className="glass-panel" style={{ padding: '14px', flex: '0 0 auto' }}>
             <RobotInfo allocationInfo={allocationInfo} />
           </div>

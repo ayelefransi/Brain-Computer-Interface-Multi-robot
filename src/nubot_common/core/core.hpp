@@ -1,4 +1,4 @@
-﻿#ifndef __NUBOT_CORE_HPP__
+#ifndef __NUBOT_CORE_HPP__
 #define __NUBOT_CORE_HPP__
 
 /// \brief compile the code with Gazebo 8.0, there are many warning, ignored them
@@ -28,7 +28,7 @@ const double WIDTHRATIO4FIELD = 1;
 const double WIDTH_RATIO= 1 ;
 const double ConstDribbleDisFirst  = 50;
 const double ConstDribbleDisSecond = 40;
-const double MAXVEL   =    300;
+const double MAXVEL   =    350;  // Balanced speed for smooth gameplay
 const double MAXW     =    5;
 const double CHASSISRADIUS =  20.3;   //cm the radius of chassiss
 const double REDUCTIONRATIO = 12.0;   //   reduction gear ratio
@@ -100,7 +100,8 @@ enum Roles{NOROLE     = 0,
            PASSIVE    = 2,
            ASSISTANT  = 3,
            MIDFIELD   = 4,
-           SUBSTITUTE = 5
+           SUBSTITUTE = 5,
+           GOALKEEPER = 6
           };
 
 enum Actions{No_Action         =0,
@@ -145,7 +146,10 @@ enum Strategy{NO_STRATEGY     = 0,
               DOWN_MAXSPEED = 16,
               CHANGE_ROBOT  = 17,
 
-              RETURN        = 18
+              RETURN        = 18,
+
+              PRESSING      = 19,   // High press - push all robots forward aggressively
+              COUNTER       = 20    // Counterattack - fast transition from defense to attack
              };
 
 enum RobotControl{STOPROBOT   = 0,

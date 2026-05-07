@@ -20,6 +20,7 @@ public:
     DPoint assistant_position_(char _current_strategy);
     DPoint midfield_position_(char _current_strategy);
     DPoint substitute_position_(char _robotID);
+    DPoint goalkeeper_position_();
 
     DPoint passive_attack_(char _current_strategy);
     DPoint assistant_attack_();

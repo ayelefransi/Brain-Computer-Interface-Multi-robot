@@ -1,9 +1,10 @@
 import React from 'react';
-import { Bot, Battery, Zap, Shield, Crosshair, Users, AlertCircle } from 'lucide-react';
+import { Bot, Battery, Zap, Shield, Crosshair, Users, AlertCircle, Goal } from 'lucide-react';
 
 const ROLE_MAP = {
   0: 'NO ROLE', 1: 'ACTIVE', 2: 'PASSIVE',
-  3: 'ASSISTANT', 4: 'MIDFIELD', 5: 'SUBSTITUTE'
+  3: 'ASSISTANT', 4: 'MIDFIELD', 5: 'SUBSTITUTE',
+  6: 'GOALKEEPER'
 };
 
 const ACTION_MAP = {
@@ -18,6 +19,7 @@ const ROLE_STYLE = {
   'ASSISTANT': { color: '#8b5cf6', icon: Users },
   'MIDFIELD':  { color: '#f59e0b', icon: Crosshair },
   'SUBSTITUTE':{ color: '#64748b', icon: AlertCircle },
+  'GOALKEEPER':{ color: '#10b981', icon: Goal },
   'NO ROLE':   { color: '#334155', icon: Bot },
   'Unknown':   { color: '#334155', icon: Bot },
 };

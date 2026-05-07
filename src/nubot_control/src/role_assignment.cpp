@@ -68,6 +68,17 @@ void Role_assignment::assignment_process_(char _current_strategy)
         gazebo_info_->RobotInfo_.current_role_=SUBSTITUTE;
         return;
     }
+
+    // Robot 5 is always the goalkeeper
+    if(gazebo_info_->myID == 5)
+    {
+        is_allocated_=true;
+        gazebo_info_->RobotInfo_.current_role_=GOALKEEPER;
+        assignment_result_[4]=4; // position index 4 = goalkeeper
+        return;
+    }
+    // Mark robot 5 as allocated in assignment_result_ so it's not assigned field roles
+    assignment_result_[4]=4;
     if(_current_strategy>STRATEGY_ROBOT && _current_strategy<REGIONAL)
     {
         is_allocated_=true;
@@ -77,27 +88,40 @@ void Role_assignment::assignment_process_(char _current_strategy)
             gazebo_info_->RobotInfo_.current_role_=ACTIVE;
         }
         else
-            for(int i=1; i<robot_positions_.size(); i++)
+        {
+            // Assign ACTIVE to the nearest robot to the ball
+            int _active_id = getNearestRobot_(gazebo_info_->BallInfo_.ball_global_loc_);
+            if(_active_id == gazebo_info_->myID)
             {
-                int _tmp_id=getNearestRobot_(robot_positions_[i]);
-                assignment_result_[_tmp_id-1]=i;
-                if(_tmp_id==gazebo_info_->myID)
+                assignment_result_[gazebo_info_->myID-1]=0;
+                gazebo_info_->RobotInfo_.current_role_=ACTIVE;
+            }
+            else
+            {
+                // Assign support roles (PASSIVE, ASSISTANT, MIDFIELD)
+                for(int i=1; i<robot_positions_.size(); i++)
                 {
-                    switch (i)
+                    int _tmp_id=getNearestRobot_(robot_positions_[i]);
+                    assignment_result_[_tmp_id-1]=i;
+                    if(_tmp_id==gazebo_info_->myID)
                     {
-                    case 1:
-                        gazebo_info_->RobotInfo_.current_role_=PASSIVE;
-                        break;
-                    case 2:
-                        gazebo_info_->RobotInfo_.current_role_=ASSISTANT;
-                        break;
-                    case 3:
-                        gazebo_info_->RobotInfo_.current_role_=MIDFIELD;
+                        switch (i)
+                        {
+                        case 1:
+                            gazebo_info_->RobotInfo_.current_role_=PASSIVE;
+                            break;
+                        case 2:
+                            gazebo_info_->RobotInfo_.current_role_=ASSISTANT;
+                            break;
+                        case 3:
+                            gazebo_info_->RobotInfo_.current_role_=MIDFIELD;
+                            break;
+                        }
                         break;
                     }
-                    break;
                 }
             }
+        }
     }
     else if(_current_strategy>RADICAL && _current_strategy<NUBOT_ONE)
     {
@@ -127,6 +151,49 @@ void Role_assignment::assignment_process_(char _current_strategy)
             }
         }
     }
+    else if(_current_strategy==PRESSING || _current_strategy==COUNTER)
+    {
+        // PRESSING/COUNTER: same as attack-style assignment
+        is_allocated_=true;
+        if(gazebo_info_->RobotInfo_.is_robot_dribble_)
+        {
+            assignment_result_[gazebo_info_->myID]=0;
+            gazebo_info_->RobotInfo_.current_role_=ACTIVE;
+        }
+        else
+        {
+            int _active_id = getNearestRobot_(gazebo_info_->BallInfo_.ball_global_loc_);
+            if(_active_id == gazebo_info_->myID)
+            {
+                assignment_result_[gazebo_info_->myID-1]=0;
+                gazebo_info_->RobotInfo_.current_role_=ACTIVE;
+            }
+            else
+            {
+                for(int i=1; i<robot_positions_.size(); i++)
+                {
+                    int _tmp_id=getNearestRobot_(robot_positions_[i]);
+                    assignment_result_[_tmp_id-1]=i;
+                    if(_tmp_id==gazebo_info_->myID)
+                    {
+                        switch (i)
+                        {
+                        case 1:
+                            gazebo_info_->RobotInfo_.current_role_=PASSIVE;
+                            break;
+                        case 2:
+                            gazebo_info_->RobotInfo_.current_role_=ASSISTANT;
+                            break;
+                        case 3:
+                            gazebo_info_->RobotInfo_.current_role_=MIDFIELD;
+                            break;
+                        }
+                        break;
+                    }
+                }
+            }
+        }
+    }
     else
     {
         is_allocated_=true;
@@ -145,9 +212,8 @@ void Role_assignment::calculate_position_(char _current_strategy)
     robot_positions_.push_back(assistant_position_(_current_strategy));
     // robot_position 3
     robot_positions_.push_back(midfield_position_(_current_strategy));
-//    std::cout<<gazebo_info_->RobotInfo_.robot_id_<<" -----------------"<<std::endl;
-//    for(int i=0; i<robot_positions_.size(); i++)
-//        std::cout<<robot_positions_[i].x_<<", "<<robot_positions_[i].y_<<std::endl;
+    // robot_position 4 — Goalkeeper
+    robot_positions_.push_back(goalkeeper_position_());
 }
 
 //void Role_assignment::predict_opponents_(char _our_strategy, char _opp_strategy)
@@ -168,6 +234,8 @@ DPoint Role_assignment::active_position_(char _current_strategy)
         _position=gazebo_info_->RobotInfo_.robot_loc_;
     else if(_current_strategy>RADICAL && _current_strategy<NUBOT_ONE)
         _position=gazebo_info_->BallInfo_.ball_global_loc_;
+    else if(_current_strategy==PRESSING || _current_strategy==COUNTER)
+        _position=gazebo_info_->BallInfo_.ball_global_loc_;
 
     return _position;
 }
@@ -177,6 +245,20 @@ DPoint Role_assignment::passive_position_(char _current_strategy)
     DPoint _position=DPoint(0,0);
     if(_current_strategy<=RADICAL)
         _position=passive_attack_(_current_strategy);
+    else if(_current_strategy==PRESSING)
+    {
+        // PRESSING: tight support near ball, push forward
+        DPoint ball = gazebo_info_->BallInfo_.ball_global_loc_;
+        _position = DPoint(ball.x_ + 150, ball.y_ + 200);
+        // Clamp to field
+        if(_position.x_ > FIELD_XLINE1 - 100) _position.x_ = FIELD_XLINE1 - 100;
+        if(fabs(_position.y_) > FIELD_YLINE1 - 50) _position.y_ = (_position.y_ > 0) ? FIELD_YLINE1 - 50 : -(FIELD_YLINE1 - 50);
+    }
+    else if(_current_strategy==COUNTER)
+    {
+        // COUNTER: sprint to wide flanking position near opponent goal
+        _position = DPoint(FIELD_XLINE2, FIELD_YLINE2);
+    }
     else
         switch (_current_strategy)
         {
@@ -203,6 +285,19 @@ DPoint Role_assignment::assistant_position_(char _current_strategy)
     DPoint _position=DPoint(0,0);
     if(_current_strategy<=RADICAL)
         _position=assistant_attack_();
+    else if(_current_strategy==PRESSING)
+    {
+        // PRESSING: cover opposite flank near ball
+        DPoint ball = gazebo_info_->BallInfo_.ball_global_loc_;
+        _position = DPoint(ball.x_ + 100, ball.y_ - 250);
+        if(_position.x_ > FIELD_XLINE1 - 100) _position.x_ = FIELD_XLINE1 - 100;
+        if(fabs(_position.y_) > FIELD_YLINE1 - 50) _position.y_ = (_position.y_ > 0) ? FIELD_YLINE1 - 50 : -(FIELD_YLINE1 - 50);
+    }
+    else if(_current_strategy==COUNTER)
+    {
+        // COUNTER: opposite wide flanking position
+        _position = DPoint(FIELD_XLINE2, FIELD_YLINE5);
+    }
     else
         switch (_current_strategy)
         {
@@ -235,6 +330,18 @@ DPoint Role_assignment::midfield_position_(char _current_strategy)
     DPoint _position=DPoint(0,0);
     if(_current_strategy<=RADICAL)
         _position=midfield_attack_(_current_strategy);
+    else if(_current_strategy==PRESSING)
+    {
+        // PRESSING: push into opponent half behind ball
+        DPoint ball = gazebo_info_->BallInfo_.ball_global_loc_;
+        _position = DPoint(ball.x_ - 200.0, 0.0);
+        if(_position.x_ < -200) _position.x_ = -200;
+    }
+    else if(_current_strategy==COUNTER)
+    {
+        // COUNTER: hold center field for transition play
+        _position = DPoint(0, 0);
+    }
     else
         switch (_current_strategy)
         {
@@ -265,6 +372,30 @@ DPoint Role_assignment::midfield_position_(char _current_strategy)
 DPoint Role_assignment::substitute_position_(char _robotID)
 {
     return DPoint(_robotID*110-982,-692);
+}
+
+DPoint Role_assignment::goalkeeper_position_()
+{
+    // Goalkeeper stays near our own goal (x = -FIELD_XLINE1 + offset)
+    // Tracks ball Y position for lateral coverage
+    DPoint ball = gazebo_info_->BallInfo_.ball_global_loc_;
+
+    // Base x position: deep in our half near the goal line
+    double gk_x = -(FIELD_XLINE1 - 80);  // 80cm in front of goal line
+
+    // Advance slightly when ball is in opponent half (more aggressive positioning)
+    if(ball.x_ > 200)
+        gk_x = -(FIELD_XLINE1 - 200);  // Come out a bit
+    else if(ball.x_ > 0)
+        gk_x = -(FIELD_XLINE1 - 120);
+
+    // Track ball Y position but stay within goal width
+    double gk_y = ball.y_ * 0.6;  // Damped tracking (don't overcommit)
+    double goal_half_width = 100.0;  // Goal is ~2m wide
+    if(gk_y > goal_half_width + 50) gk_y = goal_half_width + 50;
+    if(gk_y < -(goal_half_width + 50)) gk_y = -(goal_half_width + 50);
+
+    return DPoint(gk_x, gk_y);
 }
 
 DPoint Role_assignment::passive_attack_(char _current_strategy)
